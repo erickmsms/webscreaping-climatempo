@@ -9047,3 +9047,4 @@
 {"cidade": "careirodavarzea-am", "atualouprevisao": "previsao", "tmin": "26°", "tmax": "33°", "descricao": "-", "chuva": "Sem dados", "dt_ingest": "2026-12-29T00:26:44.489164+00:00"}
 {"cidade": "aperibe-rj", "atualouprevisao": "atual", "tmin": "24°", "tmax": "37°", "descricao": "\n          Sol com algumas nuvens. Não chove.\n        ", "chuva": "0.0mm", "dt_ingest": "2026-12-29T00:26:45.274153+00:00"}
 {"cidade": "aperibe-rj", "atualouprevisao": "previsao", "tmin": "22°", "tmax": "36°", "descricao": "\n          Sol com algumas nuvens. Não chove.\n        ", "chuva": "0.0mm", "dt_ingest": "2026-12-29T00:26:45.274153+00:00"}
+{"cidade": "careirodavarzea-am", "atualouprevisao": "atual", "tmin": "26°", "tmax": "33°", "descricao": "\n          Sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens.\n        ", "chuva": "0.0mm", "dt_ingest": "2026-12-29T04:08:48.879286+00:00"}
